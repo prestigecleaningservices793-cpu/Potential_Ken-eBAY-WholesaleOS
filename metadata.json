@@ -1,0 +1,6 @@
+{
+  "name": "Meridian WholesaleOS",
+  "description": "AI-powered UK wholesale e-commerce management platform for supplier sourcing, warehouse integration, inventory control, financial profitability, and eBay UK automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
